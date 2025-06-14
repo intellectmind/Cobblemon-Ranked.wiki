@@ -1,1 +1,1 @@
-[FAQ](https://github.com/intellectmind/Cobblemon-Ranked/wiki/FAQ)
+[Frequently Asked Questions(FAQ)](https://github.com/intellectmind/Cobblemon-Ranked/wiki/FAQ)
