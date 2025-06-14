@@ -1,5 +1,3 @@
-# ❓ 常见问题解答（FAQ） | Frequently Asked Questions
-
 ## Q1: Why does the battle UI freeze after character teleportation?**
 **Q1：为什么角色传送后战斗界面卡住了？
 
