@@ -1,4 +1,4 @@
-403: Non genuine players, duplicate server names ..
+403: duplicate server names ..
 
 429: The number of simultaneous battles exceeds the limit, please try again later ..
 
