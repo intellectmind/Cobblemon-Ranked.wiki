@@ -14,9 +14,9 @@ It's recommended to set the teleportation coordinates closer together.
 **Q2：为什么连接不上云服？
 
 **A：**  
-Please check if you are using the latest version.  
-The server is located in China-Shanghai. You can try to ping it (if unsuccessful, you may need to use a server set up by others [a cloud server version (paid) will be released after further improvements]).
+Please check if it is the latest version and try changing the server name.   
+The server is located in Shanghai, China, and you can also use cloud servers established by others.
 
 **A:**  
-请检查是否是最新版本。  
-服务器位置在中国-上海，可以尝试是否能ping通（如果不行，那只能使用他人建立的服务器[等完善后会放出云服务端(有偿)]）。
+请检查是否是最新版本，并尝试修改服务器名字。  
+服务器位置在中国-上海，你也可以使用他人建立的云服务器。
