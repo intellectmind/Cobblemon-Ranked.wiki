@@ -20,3 +20,12 @@ The server is located in Shanghai, China, and you can also use cloud servers est
 **A:**  
 请检查是否是最新版本，并尝试修改服务器名字。  
 服务器位置在中国-上海，你也可以使用他人建立的云服务器。
+
+## Q3: What is cloud server used for?**
+**Q3：云服务器是用来做什么的？
+
+**A：**  
+Used for data transfer in cross server battles.
+
+**A:**  
+用于跨服对战中的数据中转。
