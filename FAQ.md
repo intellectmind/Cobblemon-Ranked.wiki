@@ -38,3 +38,16 @@ Used for data transfer in cross server battles.
 
 **A:**  
 用于跨服对战中的数据中转。
+
+**A:**  
+请检查是否是最新版本，并尝试修改服务器名字。  
+服务器位置在中国-上海，你也可以使用他人建立的云服务器。
+
+## **Q5: How to modify image resources in the graphical client?**
+**Q5：如何修改图形客户端的图片资源？**
+
+**A：**  
+You can modify the corresponding images in the directory: `.jar\assets\cobblemon_ranked\textures\gui\`
+
+**A:**  
+可以在`.jar\assets\cobblemon_ranked\textures\gui\`目录下修改对应的图片。
