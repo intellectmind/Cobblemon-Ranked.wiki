@@ -19,16 +19,14 @@ You can use your mouse wheel to scroll through those three data areas.
 **A:**  
 你可以使用鼠标滚轮在那3个数据区域滚动。
 
-## **Q3: Why can't I connect to the cloud server?**
-**Q3：为什么连接不上云服？**
+## **Q3: How to modify image resources in the graphical client?**
+**Q3：如何修改图形客户端的图片资源？**
 
 **A：**  
-Please check if it is the latest version and try changing the server name.   
-The server is located in Shanghai, China, and you can also use cloud servers established by others.
+You can modify the corresponding images in the directory: `.jar\assets\cobblemon_ranked\textures\gui\`
 
 **A:**  
-请检查是否是最新版本，并尝试修改服务器名字。  
-服务器位置在中国-上海，你也可以使用他人建立的云服务器。
+可以在`.jar\assets\cobblemon_ranked\textures\gui\`目录下修改对应的图片。
 
 ## **Q4: What is cloud server used for?**
 **Q4：云服务器是用来做什么的？**
@@ -38,16 +36,3 @@ Used for data transfer in cross server battles.
 
 **A:**  
 用于跨服对战中的数据中转。
-
-**A:**  
-请检查是否是最新版本，并尝试修改服务器名字。  
-服务器位置在中国-上海，你也可以使用他人建立的云服务器。
-
-## **Q5: How to modify image resources in the graphical client?**
-**Q5：如何修改图形客户端的图片资源？**
-
-**A：**  
-You can modify the corresponding images in the directory: `.jar\assets\cobblemon_ranked\textures\gui\`
-
-**A:**  
-可以在`.jar\assets\cobblemon_ranked\textures\gui\`目录下修改对应的图片。
